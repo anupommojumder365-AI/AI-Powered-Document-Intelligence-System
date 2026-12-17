@@ -1,0 +1,115 @@
+{
+  "dataset": "synthetic, labels fixed before upload; exact normalized value match; numerics compared as Decimal values; no real invoices",
+  "invoice_fields": {
+    "correct": 72,
+    "eligible": 72,
+    "percent": 100.0
+  },
+  "line_fields": {
+    "correct": 36,
+    "eligible": 36,
+    "percent": 100.0
+  },
+  "documents": {
+    "total": 9,
+    "completed": 8,
+    "failed": 1,
+    "success_percent": 88.89,
+    "failure_percent": 11.11,
+    "expected_outcome_matches": 9,
+    "median_worker_ms_completed": 737.0
+  },
+  "cases": [
+    {
+      "file": "digital.pdf",
+      "expected_state": "completed",
+      "actual_state": "completed",
+      "expected_invoices": 1,
+      "actual_invoices": 1,
+      "worker_ms": 2456,
+      "wall_s": 3.457
+    },
+    {
+      "file": "scan.pdf",
+      "expected_state": "completed",
+      "actual_state": "completed",
+      "expected_invoices": 1,
+      "actual_invoices": 1,
+      "worker_ms": 1028,
+      "wall_s": 4.371
+    },
+    {
+      "file": "scan-dark.jpg",
+      "expected_state": "completed",
+      "actual_state": "completed",
+      "expected_invoices": 1,
+      "actual_invoices": 1,
+      "worker_ms": 574,
+      "wall_s": 5.031
+    },
+    {
+      "file": "image.png",
+      "expected_state": "completed",
+      "actual_state": "completed",
+      "expected_invoices": 1,
+      "actual_invoices": 1,
+      "worker_ms": 900,
+      "wall_s": 5.9
+    },
+    {
+      "file": "multipage.tiff",
+      "expected_state": "completed",
+      "actual_state": "completed",
+      "expected_invoices": 2,
+      "actual_invoices": 2,
+      "worker_ms": 3988,
+      "wall_s": 9.897
+    },
+    {
+      "file": "report.xlsx",
+      "expected_state": "completed",
+      "actual_state": "completed",
+      "expected_invoices": 1,
+      "actual_invoices": 1,
+      "worker_ms": 63,
+      "wall_s": 9.926
+    },
+    {
+      "file": "old.xls",
+      "expected_state": "completed",
+      "actual_state": "completed",
+      "expected_invoices": 1,
+      "actual_invoices": 1,
+      "worker_ms": 72,
+      "wall_s": 10.155
+    },
+    {
+      "file": "export.csv",
+      "expected_state": "completed",
+      "actual_state": "completed",
+      "expected_invoices": 1,
+      "actual_invoices": 1,
+      "worker_ms": 74,
+      "wall_s": 10.183
+    },
+    {
+      "file": "damaged.pdf",
+      "expected_state": "failed",
+      "actual_state": "failed",
+      "expected_invoices": 0,
+      "actual_invoices": 0,
+      "worker_ms": null,
+      "wall_s": 10.211
+    }
+  ],
+  "large_digital_pdf": {
+    "expected_pages": 1000,
+    "actual_pages": 1000,
+    "expected_records": 1000,
+    "actual_records": 1000,
+    "state": "completed",
+    "bytes": 549364,
+    "wall_s": 31.652,
+    "worker_ms": 31081
+  }
+}

@@ -1,0 +1,5 @@
+*
+!engine/
+!engine/**
+!requirements.txt
+**/__pycache__

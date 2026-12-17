@@ -1,0 +1,14 @@
+test_pdf_excel_mismatch (tests.test_smoke.Smoke.test_pdf_excel_mismatch) ... ok
+test_pdf_pdf_line_disagreement (tests.test_smoke.Smoke.test_pdf_pdf_line_disagreement) ... ok
+test_corrupt (tests.test_formats.Formats.test_corrupt) ... ok
+test_images (tests.test_formats.Formats.test_images) ... ok
+test_missing_and_ambiguous (tests.test_formats.Formats.test_missing_and_ambiguous) ... ok
+test_ml_uncertain_label_is_flagged (tests.test_formats.Formats.test_ml_uncertain_label_is_flagged) ... ok
+test_scan (tests.test_formats.Formats.test_scan) ... ok
+test_sheets (tests.test_formats.Formats.test_sheets) ... ok
+
+----------------------------------------------------------------------
+Ran 8 tests in 1.517s
+
+OK
+Expected PDF 105.00 / Excel 109.00 / mismatch; actual: {'status': 'mismatch', 'differences': {'total': {'left': '105.00', 'right': '109.00'}}, 'missing': []}

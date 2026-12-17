@@ -1,0 +1,1 @@
+Chromium desktop + 390px mobile. Expected: wrong key denied; live upload and cross-check; correction clears mismatch; keyword results 2; semantic BGE results; lock. Actual: all checks passed.

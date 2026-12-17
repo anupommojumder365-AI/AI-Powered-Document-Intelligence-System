@@ -1,0 +1,8 @@
+.git
+.venv
+.run
+.env*
+**/__pycache__
+**/node_modules
+**/.next
+evidence

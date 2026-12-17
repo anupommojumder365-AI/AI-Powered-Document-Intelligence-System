@@ -1,0 +1,73 @@
+{
+  "expected_denied": 401,
+  "anonymous": 401,
+  "wrong_key": 401,
+  "results": [
+    {
+      "type": "pdf",
+      "upload_status": 202,
+      "job": "completed",
+      "expected_invoice": "QA-PDF-6PGAEC3E",
+      "observed_invoice": "QA-PDF-6PGAEC3E",
+      "expected_total": "105.00",
+      "observed_total": "105.00",
+      "matched_fields": 8,
+      "validation_issues": 0,
+      "review_flags": 0,
+      "seconds": 10.199
+    },
+    {
+      "type": "jpg",
+      "upload_status": 202,
+      "job": "completed",
+      "expected_invoice": "QA-JPG-3C77WY7K",
+      "observed_invoice": "QA-JPG-3C77WY7K",
+      "expected_total": "105.00",
+      "observed_total": "105.00",
+      "matched_fields": 8,
+      "validation_issues": 0,
+      "review_flags": 2,
+      "seconds": 20.436
+    },
+    {
+      "type": "png",
+      "upload_status": 202,
+      "job": "completed",
+      "expected_invoice": "QA-PNG-QGFGAK3R",
+      "observed_invoice": "QA-PNG-QGFGAK3R",
+      "expected_total": "105.00",
+      "observed_total": "105.00",
+      "matched_fields": 8,
+      "validation_issues": 0,
+      "review_flags": 2,
+      "seconds": 7.55
+    },
+    {
+      "type": "xlsx",
+      "upload_status": 202,
+      "job": "completed",
+      "expected_invoice": "QA-XLSX-MGFQXV7N",
+      "observed_invoice": "QA-XLSX-MGFQXV7N",
+      "expected_total": "105.00",
+      "observed_total": "105.00",
+      "matched_fields": 8,
+      "validation_issues": 0,
+      "review_flags": 0,
+      "seconds": 8.551
+    },
+    {
+      "type": "csv",
+      "upload_status": 202,
+      "job": "completed",
+      "expected_invoice": "QA-CSV-37CA99ND",
+      "observed_invoice": "QA-CSV-37CA99ND",
+      "expected_total": "105.00",
+      "observed_total": "105.00",
+      "matched_fields": 8,
+      "validation_issues": 0,
+      "review_flags": 0,
+      "seconds": 6.831
+    }
+  ],
+  "total_seconds": 64.411
+}

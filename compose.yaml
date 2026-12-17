@@ -1,0 +1,65 @@
+services:
+  db:
+    image: pgvector/pgvector:pg16
+    environment:
+      POSTGRES_DB: documents
+      POSTGRES_USER: documents
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:?Create the local environment file first}
+    volumes:
+      - pgdata:/var/lib/postgresql/data
+    networks: [back]
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U documents -d documents"]
+      interval: 4s
+      timeout: 3s
+      retries: 15
+    restart: unless-stopped
+  api:
+    image: document-intelligence-python:local
+    build: .
+    environment:
+      DATABASE_URL: postgresql://documents:${POSTGRES_PASSWORD}@db:5432/documents
+      DOC_API_TOKEN: ${DOC_API_TOKEN:?Create the local environment file first}
+    volumes:
+      - uploads:/data
+    networks: [back]
+    depends_on:
+      db:
+        condition: service_healthy
+    healthcheck:
+      test: ["CMD","python","-c","import urllib.request; urllib.request.urlopen('http://127.0.0.1:8783/health',timeout=2).close()"]
+      interval: 8s
+      timeout: 3s
+      retries: 12
+    security_opt: ["no-new-privileges:true"]
+    restart: unless-stopped
+  worker:
+    image: document-intelligence-python:local
+    build: .
+    command: ["python","-m","engine.worker"]
+    environment:
+      DATABASE_URL: postgresql://documents:${POSTGRES_PASSWORD}@db:5432/documents
+    volumes:
+      - uploads:/data
+    networks: [back]
+    depends_on:
+      api:
+        condition: service_healthy
+    security_opt: ["no-new-privileges:true"]
+    restart: unless-stopped
+  web:
+    build: ./web
+    ports: ["127.0.0.1:3000:3000"]
+    networks: [front, back]
+    depends_on:
+      api:
+        condition: service_healthy
+    security_opt: ["no-new-privileges:true"]
+    restart: unless-stopped
+networks:
+  back:
+    internal: true
+  front: {}
+volumes:
+  uploads: {}
+  pgdata: {}

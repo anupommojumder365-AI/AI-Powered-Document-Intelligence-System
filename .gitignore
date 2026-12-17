@@ -1,0 +1,9 @@
+.venv/
+.run/
+__pycache__/
+*.pyc
+node_modules/
+.next/
+.env
+*.secret
+test-results/
